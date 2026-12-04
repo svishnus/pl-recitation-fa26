@@ -1,6 +1,6 @@
 # Programming Languages — Recitations (Fall 2026)
 
-Each handout is a single `.rkt` file you open in DrRacket and **Run**. Running it executes
+Most handouts are a single `.rkt` file you open in DrRacket and **Run**. Running it executes
 the code, including the tests.
 
 From recitation 3 on, most handouts are written in `#lang plai-typed`. These are plain
@@ -12,6 +12,8 @@ A few untyped handouts (recitations 1, 2, 3b, 7, 8, 9, and the macro handout in 
 handout as a page with clickable links to the Racket docs.
 
 Recitation 4 also has a [Lean 4](https://lean-lang.org/) file, [rec04/bexp.lean](rec04/bexp.lean). See [Setup](#setup) for how to open it.
+
+Recitation 11 is in [Prolog](https://www.swi-prolog.org/): [rec11/recitation11.pl](rec11/recitation11.pl). See [Setup](#setup) for how to run it.
 
 ## Schedule
 
@@ -28,6 +30,7 @@ Recitation 4 also has a [Lean 4](https://lean-lang.org/) file, [rec04/bexp.lean]
 | 8   | The lambda calculus: normal-order evaluation, Church booleans and numerals, Y         | [recitation8.rkt](rec08/recitation8.rkt)                                                                         | [recitation8-solutions.rkt](rec08/recitation8-solutions.rkt)                                                                                                                         |
 | 9   | CPS and defunctionalization: continuations as functions, then as data                 | [recitation9.rkt](rec09/recitation9.rkt)                                                                         | [recitation9-solutions.rkt](rec09/recitation9-solutions.rkt)                                                                                |
 | 10  | Effect handlers: handling, resuming, state, nondeterminism, combining handlers        | [recitation10.rkt](rec10/recitation10.rkt)                                                                       | [recitation10-solutions.rkt](rec10/recitation10-solutions.rkt)                                                                              |
+| 11  | Nondeterminism in Prolog: backtracking, an interpreter with `flip`                    | [recitation11.pl](rec11/recitation11.pl)                                                                         | _after recitation_                                                                                                                          |
 
 ## How these files work
 
@@ -63,3 +66,7 @@ solutions file).
    [live.lean-lang.org](https://live.lean-lang.org/) in your browser and paste in the contents
    of [rec04/bexp.lean](rec04/bexp.lean). The panel on the right shows the output of `#eval`
    and the proof state as you move your cursor through the file.
+7. For the Prolog file in recitation 11, you don't need to install anything either. Open
+   [SWISH](https://swish.swi-prolog.org/) in your browser, create a new **Program**, and paste
+   in the contents of [rec11/recitation11.pl](rec11/recitation11.pl). Type queries into the
+   box at the bottom right; the handout has examples to try.
